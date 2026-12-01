@@ -1,53 +1,53 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "prices": {
     "sekee": {
       "slug": "sekee",
       "name": "سکه امامی",
-      "price": 2657800000,
+      "price": 2619550000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 2657800000
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 2619550000
     },
     "nim": {
       "slug": "nim",
       "name": "نیم سکه",
-      "price": 1410400000,
+      "price": 1390200000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 1410400000
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 1390200000
     },
     "gerami": {
       "slug": "gerami",
       "name": "سکه گرمی",
-      "price": 390000000,
+      "price": 389700000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 390000000
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 389700000
     },
     "geram18": {
       "slug": "geram18",
       "name": "طلای ۱۸ عیار (هر گرم)",
-      "price": 266062000,
+      "price": 259125000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 266062000
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 259125000
     },
     "mesghal": {
       "slug": "mesghal",
       "name": "مثقال طلا",
-      "price": 1152460000,
+      "price": 1122490000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 1152460000
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 1122490000
     },
     "ons": {
       "slug": "ons",
       "name": "انس طلا (جهانی)",
-      "price": 3655.47,
+      "price": 3633.39,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-11-30T08:03:25.546Z",
-      "lastPrice": 3655.47
+      "lastSeen": "2026-12-01T09:59:31.393Z",
+      "lastPrice": 3633.39
     }
   }
 }
