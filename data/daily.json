@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "prices": {
     "sekee": {
       "slug": "sekee",
       "name": "سکه امامی",
-      "price": 2616550000,
+      "price": 2669500000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
-      "lastPrice": 2616550000
+      "lastSeen": "2026-12-03T09:28:49.687Z",
+      "lastPrice": 2669500000
     },
     "nim": {
       "slug": "nim",
       "name": "نیم سکه",
-      "price": 1384800000,
+      "price": 1409900000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
-      "lastPrice": 1384800000
+      "lastSeen": "2026-12-03T09:28:49.687Z",
+      "lastPrice": 1409900000
     },
     "gerami": {
       "slug": "gerami",
       "name": "سکه گرمی",
       "price": 389700000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
+      "lastSeen": "2026-12-03T09:28:49.687Z",
       "lastPrice": 389700000
     },
     "geram18": {
       "slug": "geram18",
       "name": "طلای ۱۸ عیار (هر گرم)",
-      "price": 258627000,
+      "price": 264938000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
-      "lastPrice": 258627000
+      "lastSeen": "2026-12-03T09:28:49.687Z",
+      "lastPrice": 264938000
     },
     "mesghal": {
       "slug": "mesghal",
       "name": "مثقال طلا",
-      "price": 1120270000,
+      "price": 1147670000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
-      "lastPrice": 1120270000
+      "lastSeen": "2026-12-03T09:28:49.687Z",
+      "lastPrice": 1147670000
     },
     "ons": {
       "slug": "ons",
       "name": "انس طلا (جهانی)",
-      "price": 3577.06,
+      "price": 3645.11,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-02T07:49:06.248Z",
-      "lastPrice": 3577.06
+      "lastSeen": "2026-12-03T09:28:49.687Z",
+      "lastPrice": 3645.11
     }
   }
 }
