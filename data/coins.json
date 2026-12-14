@@ -2,49 +2,49 @@
   "sekee": {
     "slug": "sekee",
     "name": "سکه امامی",
-    "price": 2583700000,
+    "price": 2562100000,
     "firstSeen": "2026-08-01T11:46:13.541Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
-    "lastPrice": 2583700000
+    "lastSeen": "2026-12-14T04:50:20.886Z",
+    "lastPrice": 2562100000
   },
   "nim": {
     "slug": "nim",
     "name": "نیم سکه",
-    "price": 1359900000,
+    "price": 1351600000,
     "firstSeen": "2026-08-01T11:46:13.541Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
-    "lastPrice": 1359900000
+    "lastSeen": "2026-12-14T04:50:20.886Z",
+    "lastPrice": 1351600000
   },
   "gerami": {
     "slug": "gerami",
     "name": "سکه گرمی",
     "price": 370000000,
     "firstSeen": "2026-08-01T11:46:13.541Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
+    "lastSeen": "2026-12-14T04:50:20.886Z",
     "lastPrice": 370000000
   },
   "geram18": {
     "slug": "geram18",
     "name": "طلای ۱۸ عیار (هر گرم)",
-    "price": 256886000,
+    "price": 255725000,
     "firstSeen": "2026-11-01T13:50:22.602Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
-    "lastPrice": 256886000
+    "lastSeen": "2026-12-14T04:50:20.886Z",
+    "lastPrice": 255725000
   },
   "mesghal": {
     "slug": "mesghal",
     "name": "مثقال طلا",
-    "price": 1112490000,
+    "price": 1107670000,
     "firstSeen": "2026-11-01T13:50:22.602Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
-    "lastPrice": 1112490000
+    "lastSeen": "2026-12-14T04:50:20.886Z",
+    "lastPrice": 1107670000
   },
   "ons": {
     "slug": "ons",
     "name": "انس طلا (جهانی)",
-    "price": 3725.94,
+    "price": 3703.87,
     "firstSeen": "2026-11-01T13:50:22.602Z",
-    "lastSeen": "2026-12-13T13:53:18.300Z",
-    "lastPrice": 3725.94
+    "lastSeen": "2026-12-14T04:50:20.886Z",
+    "lastPrice": 3703.87
   }
 }
