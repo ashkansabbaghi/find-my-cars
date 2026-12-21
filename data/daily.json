@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "prices": {
     "sekee": {
       "slug": "sekee",
       "name": "سکه امامی",
-      "price": 2505650000,
+      "price": 2489200000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
-      "lastPrice": 2505650000
+      "lastSeen": "2026-12-21T07:11:40.254Z",
+      "lastPrice": 2489200000
     },
     "nim": {
       "slug": "nim",
       "name": "نیم سکه",
-      "price": 1305400000,
+      "price": 1291800000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
-      "lastPrice": 1305400000
+      "lastSeen": "2026-12-21T07:11:40.254Z",
+      "lastPrice": 1291800000
     },
     "gerami": {
       "slug": "gerami",
       "name": "سکه گرمی",
-      "price": 369900000,
+      "price": 360000000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
-      "lastPrice": 369900000
+      "lastSeen": "2026-12-21T07:11:40.254Z",
+      "lastPrice": 360000000
     },
     "geram18": {
       "slug": "geram18",
       "name": "طلای ۱۸ عیار (هر گرم)",
-      "price": 251154000,
+      "price": 248384000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
-      "lastPrice": 251154000
+      "lastSeen": "2026-12-21T07:11:40.254Z",
+      "lastPrice": 248384000
     },
     "mesghal": {
       "slug": "mesghal",
       "name": "مثقال طلا",
-      "price": 1088050000,
+      "price": 1075970000,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
-      "lastPrice": 1088050000
+      "lastSeen": "2026-12-21T07:11:40.254Z",
+      "lastPrice": 1075970000
     },
     "ons": {
       "slug": "ons",
       "name": "انس طلا (جهانی)",
       "price": 3654.53,
       "firstSeen": "2026-11-01T13:50:22.602Z",
-      "lastSeen": "2026-12-20T08:04:32.178Z",
+      "lastSeen": "2026-12-21T07:11:40.254Z",
       "lastPrice": 3654.53
     }
   }
